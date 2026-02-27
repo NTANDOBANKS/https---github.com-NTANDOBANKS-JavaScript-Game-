@@ -1,0 +1,41 @@
+:root {
+    --primary: #00ff88;
+    --secondary: #ff3e3e;
+    --bg: #0f172a;
+}
+
+body {
+    margin: 0; background: var(--bg);
+    display: flex; justify-content: center; align-items: center;
+    height: 100vh; font-family: 'Arial Black', sans-serif;
+}
+
+#game-container {
+    position: relative; width: 400px; height: 600px;
+    border: 3px solid #334155; border-radius: 12px; overflow: hidden;
+}
+
+#hud {
+    position: absolute; top: 0; width: 100%; padding: 15px;
+    display: flex; justify-content: space-between; box-sizing: border-box;
+    z-index: 5; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+#combo-tag { color: var(--primary); font-size: 1.2rem; opacity: 0; transition: 0.3s; }
+
+canvas { background: #1e293b; display: block; cursor: none; }
+
+#overlay {
+    position: absolute; inset: 0; background: rgba(15, 23, 42, 0.9);
+    display: flex; justify-content: center; align-items: center; z-index: 10;
+}
+
+.modal { text-align: center; color: white; }
+
+button {
+    background: var(--primary); border: none; padding: 12px 24px;
+    font-weight: bold; border-radius: 8px; cursor: pointer;
+    box-shadow: 0 4px 0 #008f4c; transition: 0.1s;
+}
+
+button:active { transform: translateY(4px); box-shadow: 0 0 0; }

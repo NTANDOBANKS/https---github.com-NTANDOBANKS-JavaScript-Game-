@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Mania: Elite Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="hud">
+            <div class="stat">SCORE: <span id="score">0</span></div>
+            <div id="combo-tag">COMBO x1</div>
+            <div class="stat">LIVES: <span id="lives">3</span></div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="overlay">
+            <div class="modal">
+                <h1 id="title">GYM MANIA</h1>
+                <p id="message">Train your way to the top. Catch the gear!</p>
+                <button id="startBtn">START TRAINING</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
